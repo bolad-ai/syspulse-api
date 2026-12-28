@@ -23,7 +23,7 @@ truststore.inject_into_ssl()
 
 app = FastAPI(
     title="SysPulse",
-        version="0.1.0",
+        version="0.1.1",
     description="Host and network telemetry dashboard and incident brief service.",
     docs_url="/docs" if _settings.enable_docs else None,
     redoc_url="/redoc" if _settings.enable_docs else None,
