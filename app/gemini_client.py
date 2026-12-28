@@ -36,7 +36,7 @@ def summarize(prompt: str, settings: Settings, client=None, sleep=time.sleep) ->
             api_key=settings.gemini_api_key.get_secret_value(),
             http_options=types.HttpOptions(timeout=int(settings.gemini_timeout_s * 1000)),
         )
-    c    config = types.GenerateContentConfig(
+        config = types.GenerateContentConfig(
         system_instruction=INSTRUCTION,
         response_mime_type="application/json",
         response_json_schema=IncidentBrief.model_json_schema(),
